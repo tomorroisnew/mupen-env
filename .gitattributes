@@ -1,0 +1,2 @@
+# Checkpoints are 50-250 MB, over GitHub's 100 MB per-file limit, so store them with Git LFS
+oot/checkpoints/**/*.zip filter=lfs diff=lfs merge=lfs -text

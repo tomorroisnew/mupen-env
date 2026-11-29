@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train (oot.train)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "oot.train",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Env test (oot.env)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "oot.env",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
