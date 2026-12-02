@@ -4,7 +4,6 @@
 *.v64
 !mupen64/m64p_test_rom.v64
 *.st[0-9]
-oot/save_files/
 
 # Training output. Checkpoints are kept (see .gitattributes: stored with Git LFS)
 oot/videos/*
